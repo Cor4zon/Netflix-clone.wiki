@@ -2,7 +2,7 @@ Welcome to the Netflix-clone wiki!
 
 some test users
 
-`
+
 
 {
     "username": "killua",
@@ -15,7 +15,7 @@ some test users
     "updatedAt": "2023-01-19T15:03:04.775Z",
     "__v": 0
 }
-`
+
 
 {
     "username": "scoripion",

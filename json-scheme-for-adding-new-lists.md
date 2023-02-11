@@ -1,0 +1,6 @@
+{
+        "title": "",
+        "type": "",
+        "genre": "",
+        "content": []
+}

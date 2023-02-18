@@ -38,3 +38,8 @@ some test users
     "email": "cat@cat.com",
     "password": "catcat"
 }
+
+{
+    "email": "adminadmin@bk.admin",
+    "password": "qwerty"
+}

@@ -30,18 +30,11 @@ some test users
 }
 
 
-movies ids
+// "username": "cat",
+// "email": "cat@cat.com",
+// "password": "catcat"
 
-63c95e92c210ec11de2e41e9
-
-63c95ee5c210ec11de2e41eb
-
-63c95f25c210ec11de2e41ed
-
-63c95f92c210ec11de2e41ef
-
-63c95fbdc210ec11de2e41f1
-
-63c95fc2c210ec11de2e41f3
-
-63c95fc8c210ec11de2e41f5
+{
+    "email": "cat@cat.com",
+    "password": "catcat"
+}
